@@ -32,9 +32,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 <h2>Actions and Observations</h2>
 
 <p>
-<img src="<img width="1920" height="1080" alt="image" src="<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/795fe3c2-d14a-4af8-809a-2f2a8c32ef69" />
-" />
-"/>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb0f502a-f9e1-48e4-972e-abd264bd7ad3" />
 </p>
 <p><code>ipconfig</code></p>
  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
