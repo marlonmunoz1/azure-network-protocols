@@ -52,8 +52,11 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 
 <h3>Step 2: Observe ICMP Traffic.</h3>
 
-<p>A. Use Remote Desktop in <kbd><img src="assets/win.svg" width="12" height="12" alt="Win"></kbd> + <kbd>R</kbd>
-   button and connect to Windows VM using it's public IP address.</p>
+<p>A. Use Remote Desktop Connection in menu and connect to Windows VM using it's public IP address.</p>
+
+<img width="426" height="267" alt="image" src="https://github.com/user-attachments/assets/0c7bfd10-d3ab-442f-a380-bedf05881b92" /><br>
+
+
  <p>- While creating VM allow for Virtual Network to be created.</p>
  <p>- While creating VM keep same region as Resource Group.</p><br>
  <p>C. Create a Virtual Machine for Ubuntu 24.04 (linux-vm).</p>
