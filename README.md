@@ -21,10 +21,13 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 
 <h2>High-Level Steps</h2>
 
-- Step 1
-- Step 2
-- Step 3
-- Step 4
+- Create 2 Virtual Machines within the same Virtual Network / Subnet
+- Observe ICMP Traffic using while attempting to ping Linux VM from Windows VM
+- Configure a Firewall to block ICMP Traffic and observe command line ping activity
+- Observe SSH Traffic once connected to Ubuntu VM using Secure Shell (SSH)
+- Observe DHCP Traffic while issuing Windows VM new IP Address
+- Observe DNS Traffic while DNS querying
+- Observe Remote Desktop Connection Traffic
 
 <h2>Actions and Observations</h2>
 
