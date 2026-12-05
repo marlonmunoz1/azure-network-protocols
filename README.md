@@ -41,7 +41,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
  <p>b. While creating VM keep same region as Resource Group.</p><br>
  <p>Step 3: Create a Virtual Machine for Ubuntu 24.04 (linux-vm).</p>
  <p>a. While creating Ubuntu VM select same Resource Group, Virtual Network, and Region as Windows VM.</p>
- <p>b. While creating use Authentication type: username/password.</p>
+ <p>b. While creating use Authentication type: username/password (create your credentials).</p>
  
  <p>
 <img width="1686" height="620" alt="Screenshot from 2026-12-05 15-04-11" src="https://github.com/user-attachments/assets/ba01a67d-b66a-4a57-a6e9-afccbf193b57" />
