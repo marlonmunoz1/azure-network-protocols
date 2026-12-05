@@ -32,7 +32,6 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 <h2>Actions and Observations</h2>
 
 <h3>Step 1: Create Virtual Machines in a Virtual Network.</h3>
- <p>- Enter the credentials you created</p>
  <p>A. In Microsoft Azure create a Resource Group (RG-Network-Activites).</p>
  
 
@@ -54,7 +53,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 <h3>Step 2: Observe ICMP Traffic.</h3>
 
 <p>A. Use Remote Desktop Connection in menu and connect to Windows VM using it's public IP address.</p>
-
+ <p>- Enter the credentials you created</p>
 <img width="426" height="267" alt="image" src="https://github.com/user-attachments/assets/0c7bfd10-d3ab-442f-a380-bedf05881b92" /><br>
 
 
