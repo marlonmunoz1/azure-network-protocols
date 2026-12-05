@@ -31,9 +31,9 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 
 <h2>Actions and Observations</h2>
 
- <p>Step 1: In Microsoft Azure create a Resource Group</p><br>
- <p>a. Create a Virtual Machine for Windows 11 and select the Resource Group you made.</p><br>
- <p>b. </p><br>
+ <p>Step 1: In Microsoft Azure create a Resource Group.</p>
+ <p>a. Create a Virtual Machine for Windows 11 and select the Resource Group you made.</p>
+ <p>b. </p>
  
  <p>
 <img width="1686" height="620" alt="Screenshot from 2026-12-05 15-04-11" src="https://github.com/user-attachments/assets/ba01a67d-b66a-4a57-a6e9-afccbf193b57" />
