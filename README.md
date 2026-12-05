@@ -32,8 +32,12 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 <h2>Actions and Observations</h2>
 
  <p>Step 1: In Microsoft Azure create a Resource Group.</p>
- <p>a. Create a Virtual Machine for Windows 11 and select the Resource Group you made.</p>
- <p>b. </p>
+ <p>Step 2: Create a Virtual Machine for Windows 11 and select the Resource Group you made.</p>
+ <p>a. While creating VM allow for Virtual Network to be created.</p>
+ <p>b. While creating VM keep same region as Resource Group.</p>
+ <p>Step 3: Create a Virtual Machine for Ubuntu 24.04.</p>
+ <p>a. While creating Ubuntu VM select same Resource Group, Virtual Network, and Region as Windows VM.</p>
+ <p>b. While creating use Authentication type: username/password.</p>
  
  <p>
 <img width="1686" height="620" alt="Screenshot from 2026-12-05 15-04-11" src="https://github.com/user-attachments/assets/ba01a67d-b66a-4a57-a6e9-afccbf193b57" />
