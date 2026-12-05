@@ -34,7 +34,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
  <p>Step 1: In Microsoft Azure create a Resource Group (RG-Network-Activites).</p><br>
 
 <img width="1405" height="267" alt="image" src="https://github.com/user-attachments/assets/060d79b4-df76-4b05-a67e-b6d05336d195" />
-
+<br>
  
  <p>Step 2: Create a Virtual Machine for Windows 11 (windows-vm) and select the Resource Group you made.</p>
  <p>a. While creating VM allow for Virtual Network to be created.</p>
