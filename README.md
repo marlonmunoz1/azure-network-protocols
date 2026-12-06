@@ -57,7 +57,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 <img width="426" height="267" alt="image" src="https://github.com/user-attachments/assets/0c7bfd10-d3ab-442f-a380-bedf05881b92" /><br>
 
 
- <p>- While creating VM allow for Virtual Network to be created.</p>
+<p>B. In Windows VM download and install Wireshark.</p>
  <p>- While creating VM keep same region as Resource Group.</p><br>
  <p>C. Create a Virtual Machine for Ubuntu 24.04 (linux-vm).</p>
  <p>- While creating Ubuntu VM select same Resource Group, Virtual Network, and Region as Windows VM.</p>
