@@ -47,14 +47,14 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
  
  <p>
 <img width="1686" height="620" alt="Screenshot from 2026-12-05 15-04-11" src="https://github.com/user-attachments/assets/ba01a67d-b66a-4a57-a6e9-afccbf193b57" />
-</p>
+</p> <br> <br><br> <br>
 
 
 <h3>Step 2: Observe ICMP Traffic.</h3>
 
 <p>A. Use Remote Desktop Connection in menu and connect to Windows VM using it's public IP address.</p>
  <p>- Enter the credentials you created</p>
-<img width="426" height="267" alt="image" src="https://github.com/user-attachments/assets/0c7bfd10-d3ab-442f-a380-bedf05881b92" /><br>
+<img width="426" height="267" alt="image" src="https://github.com/user-attachments/assets/0c7bfd10-d3ab-442f-a380-bedf05881b92" /><br> <br>
 
 
 <p>B. In Windows VM download and install <a href="https://www.wireshark.org/download.html">Wireshark</a>.</p>
@@ -74,7 +74,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 
  <p>E. Ping a public website PowerShell and watch activity in Wireshark</p>
  <img width="1011" height="731" alt="ping google Wireshark ICMP" src="https://github.com/user-attachments/assets/a9e2ba65-d48f-4c8d-8ef9-239ee1d4320c" />
-<img width="830" height="358" alt="ping google ICMP" src="https://github.com/user-attachments/assets/d7baa2a2-2570-4ba2-8be7-e0e3cff06331" /><br>
+<img width="830" height="358" alt="ping google ICMP" src="https://github.com/user-attachments/assets/d7baa2a2-2570-4ba2-8be7-e0e3cff06331" /><br> <br> <br><br>
 
 <h3>Step 3: Observe ICMP Traffic After Configuring Network Security Group</h3>
 
