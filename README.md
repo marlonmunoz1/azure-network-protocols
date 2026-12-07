@@ -96,7 +96,10 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
  <img width="374" height="164" alt="SSH Filter" src="https://github.com/user-attachments/assets/d05efa68-6d65-4476-95a6-f76fddad8f8a" /> <br><br>
 
   <p>B. From Windows VM PowerShell, SSH into Ubuntu VM.</p>
-   <p>- Use <code>ssh <username-you-created></code></p> <br><br><br><br>
+   <p>- Use <code>ssh "username-you-created"@"private address"</code>.</p> 
+   <p>Enter commands and Observe SSH traffic in Wireshark.</p>
+   
+   <br><br><br><br>
   
 
 
