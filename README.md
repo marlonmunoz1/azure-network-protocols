@@ -107,7 +107,8 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
    <h3>Step 5: Observe DHCP Traffic</h3>
    <p>A. Filter for DHCP Traffic using "udp.port == 67 || udp.port == 68".</p>
    <img width="538" height="165" alt="DHCP port filter" src="https://github.com/user-attachments/assets/a01b595d-528f-41b4-ac3f-ec744bf61889" /> <br><br>
-   <p>B. Use command <code>ipconfig /release; ipconfig /renew</code></p>
+   <p>B. Run command <code>ipconfig /release; ipconfig /renew</code>.</p>
+   <p>- Observe DHCP Traffic (Windows VM reaching out to DHCP to obtain new IP Address).</p>
 
 
 
