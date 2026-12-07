@@ -66,7 +66,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 <img width="777" height="364" alt="icmp filter" src="https://github.com/user-attachments/assets/2478d5c9-0242-4c7e-a8fd-0a645fc25e0c" /> <br><br><br><br>
 
 
- <p>D. Get Private IP Address from Ubunut VM and ping from Windows VM using command line or PowerShell.</p>
+ <p>D. Get Private IP Address from Ubunutu VM and ping from Windows VM using command line or PowerShell.</p>
  <p>- Observe ping activity in Wireshark.</p>
 
 <img width="1038" height="737" alt="ICMP Traffic ping" src="https://github.com/user-attachments/assets/2e18a767-b7c6-4124-9577-00251cb6f61c" /> <br><br><br><br>
@@ -114,7 +114,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
    <h3>Step 6: Observe DNS Traffic</h3>
    <p>A. Filter for DNS Traffic using "tcp.port == 53 || udp.port == 53".</p>
    <img width="543" height="171" alt="dns filter" src="https://github.com/user-attachments/assets/f9a0b188-475b-4163-97dd-5ac1a3f1d3c0" /> <br> <br>
-   <p>B. Run "nslookup <any-public-website>" to find what there IP Addresses are.</p>
+   <p>B. Run "nslookup apple.com" to find what its IP Address is.</p>
    <p>- Observe DNS Querying Traffic.</p>
    <img width="1600" height="791" alt="DNS Traffic nslookup" src="https://github.com/user-attachments/assets/6806bf90-2cc9-4f5b-8b6e-4627387d8ae8" /> <br><br><br><br>
 
@@ -122,7 +122,8 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
    <p>A. Filter for RDP Traffic using "tcp.port == 3389".</p>
    <img width="282" height="82" alt="RDP filter" src="https://github.com/user-attachments/assets/abee9e8e-5a43-405b-8940-9542a70d31a4" /> <br><br>
    <p>B. Observe the RDP Traffic, you can see constant packets occurring due to the Remote Desktop Connection using a live connection.</p>
-   <img width="1249" height="531" alt="RDP Traffic constant" src="https://github.com/user-attachments/assets/c038eac0-d1c6-4238-8d91-2bb13d8f4e57" /> <br><br><br><br>
+   <img width="1249" height="531" alt="RDP Traffic constant" src="https://github.com/user-attachments/assets/c038eac0-d1c6-4238-8d91-2bb13d8f4e57" /> <br><br>
+   <p>C. In Azure, make sure to click Both VMs and click stop.</p>
 
 
 
