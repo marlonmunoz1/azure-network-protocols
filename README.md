@@ -111,6 +111,12 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
    <p>- Observe DHCP Traffic (Windows VM reaching out to DHCP to obtain new IP Address).</p>
    <img width="963" height="736" alt="Broadcast DHCP Traffic" src="https://github.com/user-attachments/assets/a266032f-8791-4bd9-9454-d6802c3e3a23" /> <br><br><br><br>
 
+   <h3>Step 6: Observe DNS Traffic</h3>
+   <p>A. Filter for DNS Traffic using "tcp.port == 53 || udp.port == 53".</p>
+   <img width="543" height="171" alt="dns filter" src="https://github.com/user-attachments/assets/f9a0b188-475b-4163-97dd-5ac1a3f1d3c0" /> <br> <br>
+   
+
+
 
 
 
