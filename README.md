@@ -78,7 +78,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 <h3>Step 3: Observe ICMP Traffic After Configuring Network Security Group</h3>
 
  <p>A. Execute a non stop ping from Windows VM to Ubuntu VM using:</p>
- <p><code>ping <private address> -t</code>/p><br>
+ <p><code>ping <private address> -t</code></p><br>
 
 <img width="1013" height="865" alt="perpetual NSG ping before" src="https://github.com/user-attachments/assets/2afeff0d-d54b-40d3-bbc0-99bb44cc8987" /> <br><br>
 
