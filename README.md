@@ -123,7 +123,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
    <img width="282" height="82" alt="RDP filter" src="https://github.com/user-attachments/assets/abee9e8e-5a43-405b-8940-9542a70d31a4" /> <br><br>
    <p>B. Observe the RDP Traffic, you can see constant packets occurring due to the Remote Desktop Connection using a live connection.</p>
    <img width="1249" height="531" alt="RDP Traffic constant" src="https://github.com/user-attachments/assets/c038eac0-d1c6-4238-8d91-2bb13d8f4e57" /> <br><br>
-   <p>C. In Azure, make sure to click Both VMs and click stop.</p>
+   <p>C. In Azure, you can now delete the Resource Group "RG-Network-Activites".</p>
 
 
 
