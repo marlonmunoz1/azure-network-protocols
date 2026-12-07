@@ -54,7 +54,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 
 <p>A. Use Remote Desktop Connection in menu and connect to Windows VM using it's public IP address.</p>
  <p>- Enter the credentials you created</p>
-<img width="426" height="267" alt="image" src="https://github.com/user-attachments/assets/0c7bfd10-d3ab-442f-a380-bedf05881b92" /><br><br>
+<img width="426" height="267" alt="image" src="https://github.com/user-attachments/assets/0c7bfd10-d3ab-442f-a380-bedf05881b92" /> <br><br>
 
 
 <p>B. In Windows VM download and install <a href="https://www.wireshark.org/download.html">Wireshark</a>.</p>
@@ -63,17 +63,17 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
  <p>C. Start a packet Capture</p>
  <p>- Filter for ICMP Traffic</p>
 
-<img width="777" height="364" alt="icmp filter" src="https://github.com/user-attachments/assets/2478d5c9-0242-4c7e-a8fd-0a645fc25e0c" /> <br><br>
+<img width="777" height="364" alt="icmp filter" src="https://github.com/user-attachments/assets/2478d5c9-0242-4c7e-a8fd-0a645fc25e0c" /> <br><br><br><br>
 
 
  <p>D. Get Private IP Address from Ubunut VM and ping from Windows VM using command line or PowerShell.</p>
  <p>- Observe ping activity in Wireshark.</p>
 
-<img width="1038" height="737" alt="ICMP Traffic ping" src="https://github.com/user-attachments/assets/2e18a767-b7c6-4124-9577-00251cb6f61c" /> <br><br>
+<img width="1038" height="737" alt="ICMP Traffic ping" src="https://github.com/user-attachments/assets/2e18a767-b7c6-4124-9577-00251cb6f61c" /> <br><br><br><br>
 
  <p>E. Ping a public website PowerShell and watch activity in Wireshark</p>
  <img width="1011" height="731" alt="ping google Wireshark ICMP" src="https://github.com/user-attachments/assets/a9e2ba65-d48f-4c8d-8ef9-239ee1d4320c" />
-<img width="830" height="358" alt="ping google ICMP" src="https://github.com/user-attachments/assets/d7baa2a2-2570-4ba2-8be7-e0e3cff06331" /><br> <br> <br><br>
+<img width="830" height="358" alt="ping google ICMP" src="https://github.com/user-attachments/assets/d7baa2a2-2570-4ba2-8be7-e0e3cff06331" /><br><br><br><br>
 
 <h3>Step 3: Observe ICMP Traffic After Configuring Network Security Group</h3>
 
