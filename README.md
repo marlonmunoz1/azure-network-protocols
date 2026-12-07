@@ -64,7 +64,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
  <p>- Filter for ICMP Traffic</p>
 
 <img width="777" height="364" alt="icmp filter" src="https://github.com/user-attachments/assets/2478d5c9-0242-4c7e-a8fd-0a645fc25e0c" />
-<br/>
+<br>
 
  <p>D. Get Private IP Address from Ubunut VM and ping from Windows VM using command line or PowerShell.</p>
  <p>- Observe ping activity in Wireshark.</p>
