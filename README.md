@@ -78,7 +78,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 <h3>Step 3: Observe ICMP Traffic After Configuring Network Security Group</h3>
 
  <p>A. Execute a non stop ping from Windows VM to Ubuntu VM using:</p>
- <p><code>ping <private address> -t</code></p><br>
+ <p><code>ping "private address" -t</code></p><br>
 
 <img width="1013" height="865" alt="perpetual NSG ping before" src="https://github.com/user-attachments/assets/2afeff0d-d54b-40d3-bbc0-99bb44cc8987" /> <br><br>
 
@@ -92,7 +92,13 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
  <p>- Traffic should start working again.</p> <br><br><br><br>
 
 <h3>Step 4: Observe SSH Traffic</h3>
-  <p>- Filter for SSH Traffic</p>
- 
+  <p>A. Filter for SSH Traffic</p>
+ <img width="374" height="164" alt="SSH Filter" src="https://github.com/user-attachments/assets/d05efa68-6d65-4476-95a6-f76fddad8f8a" /> <br><br>
+
+  <p>B. From Windows VM PowerShell, SSH into Ubuntu VM.</p>
+   <p>- Use <code>ssh "username"</code></p> <br><br><br><br>
+  
+
+
  
 
