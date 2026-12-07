@@ -58,11 +58,14 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 
 
 <p>B. In Windows VM download and install <a href="https://www.wireshark.org/download.html">Wireshark</a>.</p>
-<p>- While creating VM keep same region as Resource Group.</p><br>
+<br>
 
- <p>C. Create a Virtual Machine for Ubuntu 24.04 (linux-vm).</p>
- <p>- While creating Ubuntu VM select same Resource Group, Virtual Network, and Region as Windows VM.</p>
- <p>- While creating use Authentication type: username/password (create your credentials).</p>
+ <p>C. Start a packet Capture</p>
+ <p>- Filter for ICMP Traffic</p>
+
+<img width="777" height="364" alt="icmp filter" src="https://github.com/user-attachments/assets/2478d5c9-0242-4c7e-a8fd-0a645fc25e0c" />
+
+ 
 <br />
 
 <p>
