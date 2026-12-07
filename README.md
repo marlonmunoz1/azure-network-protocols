@@ -104,7 +104,11 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
    <img width="1522" height="840" alt="exit ssh pshell" src="https://github.com/user-attachments/assets/40cd250a-6436-49e6-aa5d-afb6711494e6" /> <br><br><br><br>
 
 
-   <h3>Step 5: Observe SSH Traffic</h3>
+   <h3>Step 5: Observe DHCP Traffic</h3>
+   <p>A. Filter for DHCP Traffic using "udp.port == 67 || udp.port == 68".</p>
+   <img width="538" height="165" alt="DHCP port filter" src="https://github.com/user-attachments/assets/a01b595d-528f-41b4-ac3f-ec744bf61889" /> <br><br>
+   <p>B. Use command <code>ipconfig /release; ipconfig /renew</code></p>
+
 
 
  
