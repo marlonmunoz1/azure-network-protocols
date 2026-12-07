@@ -89,6 +89,10 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
  <img width="1742" height="924" alt="Block ICMP after" src="https://github.com/user-attachments/assets/e57a186a-bee9-48e2-b6a9-0c271e5c82cd" /> <br><br>
 
  <p>C. Remove block on incoming ICMP Traffic and observe Traffic.</p>
+ <p>- Traffic should start working again.</p> <br><br><br><br>
 
+<h3>Step 4: Observe SSH Traffic</h3>
+  <p>- Filter for SSH Traffic</p>
+ 
  
 
