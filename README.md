@@ -100,10 +100,14 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
    <p>- Enter password you created (will be invisible).</p> 
    <p>- Enter commands and Observe SSH traffic in Wireshark.</p>
    <img width="1500" height="864" alt="SSH Traffic" src="https://github.com/user-attachments/assets/255289c0-83fb-493c-b4b0-6fab2a3fdd8b" /> <br><br>
-   
+   <p>C. Exit SSH using "exit" and press Enter.</p>
+   <img width="1522" height="840" alt="exit ssh pshell" src="https://github.com/user-attachments/assets/40cd250a-6436-49e6-aa5d-afb6711494e6" /> <br><br><br><br>
 
-   
-   <br><br><br><br>
+
+   <h3>Step 5: Observe SSH Traffic</h3>
+
+
+ 
   
 
 
