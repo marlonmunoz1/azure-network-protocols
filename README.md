@@ -52,7 +52,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 
 <h3>Step 2: Observe ICMP Traffic.</h3>
 
-<p>A. Use Remote Desktop Connection in menu and connect to Windows VM using it's public IP address.</p>
+<p>A. Use Remote Desktop Connection in menu and connect to Windows VM using its public IP address.</p>
  <p>- Enter the credentials you created</p>
 <img width="426" height="267" alt="image" src="https://github.com/user-attachments/assets/0c7bfd10-d3ab-442f-a380-bedf05881b92" /> <br><br>
 
@@ -107,7 +107,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
    <h3>Step 5: Observe DHCP Traffic</h3>
    <p>A. Filter for DHCP Traffic using "udp.port == 67 || udp.port == 68".</p>
    <img width="538" height="165" alt="DHCP port filter" src="https://github.com/user-attachments/assets/a01b595d-528f-41b4-ac3f-ec744bf61889" /> <br><br>
-   <p>B. Run command <code>ipconfig /release; ipconfig /renew</code> (Winows VM may disconnect and reconnect due to new IP being assigned).</p>
+   <p>B. Run command <code>ipconfig /release; ipconfig /renew</code> (Windows VM may disconnect and reconnect due to new IP being assigned).</p>
    <p>- Observe DHCP Traffic (Windows VM reaching out to DHCP to obtain new IP Address).</p>
    <img width="963" height="736" alt="Broadcast DHCP Traffic" src="https://github.com/user-attachments/assets/a266032f-8791-4bd9-9454-d6802c3e3a23" /> <br><br><br><br>
 
