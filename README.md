@@ -114,6 +114,10 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
    <h3>Step 6: Observe DNS Traffic</h3>
    <p>A. Filter for DNS Traffic using "tcp.port == 53 || udp.port == 53".</p>
    <img width="543" height="171" alt="dns filter" src="https://github.com/user-attachments/assets/f9a0b188-475b-4163-97dd-5ac1a3f1d3c0" /> <br> <br>
+   <p>B. Run "nslookup <any-public-website>" to find what there IP Addresses are.</p>
+   <p>- Observe DNS Querying Traffic.</p>
+   <img width="1600" height="791" alt="DNS Traffic nslookup" src="https://github.com/user-attachments/assets/6806bf90-2cc9-4f5b-8b6e-4627387d8ae8" /> <br><br><br><br>
+   
    
 
 
